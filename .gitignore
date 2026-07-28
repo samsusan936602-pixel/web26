@@ -1,0 +1,4 @@
+node_modules/
+.next/
+.worktrees/
+npm-debug.log*
